@@ -1,0 +1,19 @@
+# Compiler
+ g++
+
+# Executable name
+ analyzer
+
+# Source files
+main.cpp LogAnalyzer.cpp
+
+# Header files
+LogAnalyzer.h LogEntry.h
+
+# Compile source files and generate executable
+g++ main.cpp LogAnalyzer.cpp -o analyzer
+
+# Remove generated executable
+clean:
+	rm -f *.o analyzer
+
