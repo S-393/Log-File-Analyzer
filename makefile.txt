@@ -1,19 +1,28 @@
+
 # Compiler
- g++
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -std=c++11 -Wall
 
 # Executable name
- analyzer
+TARGET = analyzer
 
 # Source files
-main.cpp LogAnalyzer.cpp
+SOURCES = main.cpp LogAnalyzer.cpp
 
 # Header files
-LogAnalyzer.h LogEntry.h
+HEADERS = LogAnalyzer.h LogEntry.h
+
+# Default target
+all: $(TARGET)
 
 # Compile source files and generate executable
-g++ main.cpp LogAnalyzer.cpp -o analyzer
+$(TARGET): $(SOURCES) $(HEADERS)
+	$(CXX) $(CXXFLAGS) $(SOURCES) -o $(TARGET)
 
-# Remove generated executable
+# Remove generated executable and object files
 clean:
-	rm -f *.o analyzer
+	rm -f *.o $(TARGET)
 
+.PHONY: all clean
