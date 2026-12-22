@@ -172,7 +172,10 @@ Through this project, I gained practical experience in:
 - Add date-wise and IP-wise filtering.
 - Support larger log files with improved processing efficiency.
 
+## AUTHOR NAME:
+NARSINGOJU SAI SOUJANYA
+Project: Log File Analyzer Using C++ STL Containers  
+Language: C++  
+Category: C++ / STL / File Handling
 
-**Project:** Log File Analyzer Using C++ STL Containers  
-**Language:** C++  
-**Category:** C++ / STL / File Handling
+Developed as part of Embedded Systems learning
