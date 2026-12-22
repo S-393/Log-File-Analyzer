@@ -82,7 +82,7 @@ YYYY-MM-DD HH:MM:SS LOG_LEVEL IP_ADDRESS MESSAGE
 
 ### Step 1: Clone the Repository
 
-git clone <your-repository-url>
+git clone <https://github.com/S-393/Log-File-Analyzer.git>
 
 
 ### Step 2: Navigate to the Project Directory
@@ -93,7 +93,7 @@ cd LogFileAnalyzer
 
 ### Step 3: Compile the Program
 
-g++ main.cpp LogAnalyzer.cpp -o analyzer
+make
 
 
 ### Step 4: Run the Program
@@ -107,6 +107,9 @@ powershell
 
 ./analyzer
 
+### Step 5: Clean Build Files
+
+make clean
 
 Make sure `logfile.txt` is present in the program's working directory.
 
